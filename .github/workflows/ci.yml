@@ -30,13 +30,13 @@ jobs:
         run: mvn -B verify
       - name: Upload JaCoCo report
         if: matrix.os == 'ubuntu-latest' && matrix.java == 21
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: jacoco-report
           path: target/site/jacoco
       - name: Upload test reports
         if: always() && matrix.os == 'ubuntu-latest'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: test-reports-java-${{ matrix.java }}
           path: target/surefire-reports
