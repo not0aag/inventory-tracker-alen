@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>StockPilot</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">SP</span>
+      <div>
+        <h1>StockPilot</h1>
+        <p>Inventory command center</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button id="themeToggle" class="ghost" type="button">Dark mode</button>
+      <button id="seedBtn" class="ghost" type="button">Seed demo</button>
+      <button id="refreshBtn" class="primary" type="button">Refresh</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="kpis" id="kpis"></section>
+
+    <section class="grid">
+      <article class="card">
+        <div class="card-head">
+          <h2>Products</h2>
+          <div class="filters">
+            <input id="search" type="search" placeholder="Search SKU or name" />
+            <select id="statusFilter">
+              <option value="">All statuses</option>
+              <option value="HEALTHY">Healthy</option>
+              <option value="LOW">Low</option>
+              <option value="OUT">Out</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-sort="SKU">SKU</th>
+                <th data-sort="NAME">Name</th>
+                <th data-sort="QUANTITY">Qty</th>
+                <th>ROP</th>
+                <th data-sort="PRICE">Price</th>
+                <th>Status</th>
+                <th>Adjust</th>
+              </tr>
+            </thead>
+            <tbody id="productRows"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <aside class="stack">
+        <article class="card">
+          <h2>Alerts</h2>
+          <ul id="alertList" class="alert-list"></ul>
+        </article>
+        <article class="card">
+          <h2>Stock by category</h2>
+          <div id="categoryChart" class="chart"></div>
+        </article>
+        <article class="card">
+          <h2>Reorder suggestions</h2>
+          <ul id="reorderList" class="plain-list"></ul>
+        </article>
+      </aside>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
