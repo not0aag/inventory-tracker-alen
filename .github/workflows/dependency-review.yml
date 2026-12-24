@@ -23,5 +23,5 @@ jobs:
             echo "enabled=false" >> "$GITHUB_OUTPUT"
             echo "Dependency graph is not enabled for this repository; skipping dependency review."
           fi
-      - uses: actions/dependency-review-action@v4
+      - uses: actions/dependency-review-action@v5
         if: steps.graph.outputs.enabled == 'true'
