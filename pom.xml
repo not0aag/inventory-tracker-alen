@@ -27,7 +27,7 @@
     <junit.version>5.11.4</junit.version>
     <assertj.version>3.27.3</assertj.version>
     <mockito.version>5.14.2</mockito.version>
-    <jacoco.version>0.8.12</jacoco.version>
+    <jacoco.version>0.8.16</jacoco.version>
     <spotless.version>2.43.0</spotless.version>
   </properties>
 
