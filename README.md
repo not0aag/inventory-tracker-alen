@@ -116,7 +116,7 @@ mvn -B verify
 
 `mvn verify` runs Spotless, JUnit 5, JaCoCo (80% line coverage), and builds `target/stockpilot-all.jar`.
 
-CI runs the same verify goal on Java 17 and 21, with Windows and macOS smoke jobs.
+CI runs the same verify goal on Java 17 and 21, with Windows and macOS smoke jobs. Dependency Review runs when the repository dependency graph is enabled.
 
 ## Docker
 
